@@ -14,7 +14,7 @@
       }
     },
     "address": "https://nihaltp.github.io/fdroid/repo",
-    "timestamp": 1796137079000,
+    "timestamp": 1796244144000,
     "antiFeatures": {
       "Ads": {
         "description": {
@@ -1894,43 +1894,43 @@
             "en-US": [
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/1.png",
-                "sha256": "7340af3531a75ee1a3a37ab5d92378dce9556f477da92d1e1de8d32295c08072",
-                "size": 80564
+                "sha256": "f27f792a0b19d0ba2e23196460383f15661e4a38e9325d835db39c24cec7b845",
+                "size": 72305
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/2.png",
-                "sha256": "707884e33c9b9f89250fb5a46e19c5d1a9670a77cda592e69eec4037ee3c36ac",
-                "size": 79363
+                "sha256": "4fff7b89342dfa1c33ce88d2da6b6f82a923654ad6872c94d4f1e1b4caac3104",
+                "size": 69871
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/3.png",
-                "sha256": "d273a33ab417c3e0ecc468e4cc8d7db4bf1d68b67dc57c3b6e3a65290e24dd3a",
-                "size": 52006
+                "sha256": "c17221090e9516306025f33e2384422482027bdee0df3cd15681eec0a87aa5a4",
+                "size": 46860
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/4.png",
-                "sha256": "7dd8210122aa6378d48ac81e929fb1927f36499d44017dcea329f94305790b67",
-                "size": 102594
+                "sha256": "beab13aa7bf91454319cbcdec3488692ca0f2e8d774906b94378f11baed5d3f4",
+                "size": 99751
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/5.png",
-                "sha256": "1a2266f796c76895e641781c939b9787f0f8419e486383ddd253110c7548a2b2",
-                "size": 80397
+                "sha256": "722eb72574bdcbacfa059b1415a237791f6136c3d368d1762f708f2829fdf6f8",
+                "size": 71665
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/6.png",
-                "sha256": "abfd93b375d1815e22f1f4d7ce5d3ec1fdb5ded834623956583c2b6f8ebed09e",
-                "size": 79191
+                "sha256": "019dbdcac137b099bd0f6b704745b53dd80b997e24bcdf31eece5630dc4991d3",
+                "size": 69077
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/7.png",
-                "sha256": "e9621e76a48dd93aaedf2bb17cfdc0ac3c7681821433824d2edab0ebfe17ed82",
-                "size": 52030
+                "sha256": "98fce2e4217d979f91a5820a5aa7978ed25fef66a6f4290fd574a562bb7a65f4",
+                "size": 46416
               },
               {
                 "name": "/com.nihaltp.smartringtone/en-US/phoneScreenshots/8.png",
-                "sha256": "2e7dc32298c408c4061b353d0ba673dfa38b3158eca0fe4444e03f54218a0c3f",
-                "size": 103104
+                "sha256": "679c7f3b314e386f2b1b4e8d67e533be2b2d39c45c8d6ae5849b1cac02cce180",
+                "size": 98083
               }
             ]
           }
