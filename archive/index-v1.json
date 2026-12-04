@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796244141000,
+    "timestamp": 1796343382000,
     "version": 20002,
     "name": "nihaltp's F-Droid Archive",
     "icon": "icon.png",
@@ -51,8 +51,8 @@
         "System",
         "Utilities"
       ],
-      "suggestedVersionName": "1.6.1",
-      "suggestedVersionCode": "110",
+      "suggestedVersionName": "1.6.2",
+      "suggestedVersionCode": "120",
       "description": "Smart Ringtone automatically changes contact-specific ringtones based on your call history.\n\nThe app tracks missed, rejected, incoming, and outgoing calls, assigning a score to each contact. As a contact's score changes, Smart Ringtone can automatically update their ringtone, helping important callers stand out.\n\nFeatures:\n\n* Automatic contact ringtone assignment\n* Configurable ringtone priority levels\n* Call score tracking based on call activity\n* Support for missed, rejected, incoming, and outgoing calls\n* Contact score management and reset controls\n* Local processing with no account required\n* No internet connection required\n\nSmart Ringtone uses Android's built-in contact ringtone functionality and performs all processing on the device. No call logs, contacts, or personal information are transmitted to external servers.\n\nRequired permissions:\n\n* Contacts - to read and update contact ringtone settings\n* Phone State - to detect call state changes\n* Call Logs - to process call activity and update scores\n",
       "issueTracker": "https://github.com/nihaltp/SmartRingtone/issues",
       "license": "MIT",
@@ -61,7 +61,7 @@
       "webSite": "https://nihaltp.vercel.app/apps/SmartRingtone/",
       "added": 1780700986000,
       "packageName": "com.nihaltp.smartringtone",
-      "lastUpdated": 1783250391000,
+      "lastUpdated": 1796343370000,
       "localized": {
         "en-US": {
           "name": "Smart Ringtone"
@@ -949,6 +949,70 @@
       }
     ],
     "com.nihaltp.smartringtone": [
+      {
+        "added": 1780834746000,
+        "apkName": "com.nihaltp.smartringtone_82.apk",
+        "hash": "7ae1aa77a56f655fa112f66bd105f83374c060d85adbd95f97f547a16f2af49b",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "packageName": "com.nihaltp.smartringtone",
+        "sig": "43c2f9314c91e754dada460d54272176",
+        "signer": "10c351689ea7971f03ff954f817fa677e2344b0ead14bb707329057d0fee3f0b",
+        "size": 1574522,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.READ_CALL_LOG",
+            null
+          ],
+          [
+            "android.permission.READ_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.WRITE_CONTACTS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.READ_MEDIA_AUDIO",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "com.nihaltp.smartringtone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 82,
+        "versionName": "1.5.0"
+      },
       {
         "added": 1780834745000,
         "apkName": "com.nihaltp.smartringtone_81.apk",

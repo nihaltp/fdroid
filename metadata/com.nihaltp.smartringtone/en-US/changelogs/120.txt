@@ -1,7 +1,8 @@
-Smart Ringtone v1.6.2 (2026-12-02)
+Smart Ringtone v1.6.2 (2026-12-03)
 
 Commits included in this release:
 - 80b0dbf  fix: add checks for keystore properties existence in signing configuration
+- 7a0c3b0  style: fix ktlint violations in SettingsTab.kt
 - 78746b4  docs: update README
 - 7a19e12  docs: update README
 - a44d74d  ci: add CI workflow for building and testing Android app
@@ -20,5 +21,5 @@ Commits included in this release:
 - bfe85c1  chore: add release workflow and message template for APK distribution
 - 21d3d47  chore: add 'Back' string resource for navigation
 - 43d352e  chore: add aboutlibraries.json to .gitignore
-- dcaaab2  chore: update release preparation process and enhance GitHub release workflow
-- 3c99d30  chore: disable dynamic colors in screenshot mode for consistent screenshots
+- 50147b1  chore: update release preparation process and enhance GitHub release workflow
+- da66584  chore: disable dynamic colors in screenshot mode for consistent screenshots

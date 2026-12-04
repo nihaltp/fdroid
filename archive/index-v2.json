@@ -14,7 +14,7 @@
       }
     },
     "address": "https://nihaltp.github.io/fdroid/archive",
-    "timestamp": 1796244141000,
+    "timestamp": 1796343382000,
     "antiFeatures": {
       "Ads": {
         "description": {
@@ -1009,7 +1009,7 @@
           "Utilities"
         ],
         "issueTracker": "https://github.com/nihaltp/SmartRingtone/issues",
-        "lastUpdated": 1783250391000,
+        "lastUpdated": 1796343370000,
         "license": "MIT",
         "sourceCode": "https://github.com/nihaltp/SmartRingtone",
         "webSite": "https://nihaltp.vercel.app/apps/SmartRingtone/",
@@ -1027,6 +1027,66 @@
         "preferredSigner": "10c351689ea7971f03ff954f817fa677e2344b0ead14bb707329057d0fee3f0b"
       },
       "versions": {
+        "7ae1aa77a56f655fa112f66bd105f83374c060d85adbd95f97f547a16f2af49b": {
+          "added": 1780834746000,
+          "file": {
+            "name": "/com.nihaltp.smartringtone_82.apk",
+            "sha256": "7ae1aa77a56f655fa112f66bd105f83374c060d85adbd95f97f547a16f2af49b",
+            "size": 1574522
+          },
+          "manifest": {
+            "versionName": "1.5.0",
+            "versionCode": 82,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "10c351689ea7971f03ff954f817fa677e2344b0ead14bb707329057d0fee3f0b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.READ_CALL_LOG"
+              },
+              {
+                "name": "android.permission.READ_CONTACTS"
+              },
+              {
+                "name": "android.permission.WRITE_CONTACTS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.nihaltp.smartringtone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "24b6b37e2cca9be5fbf4336cf9e698f6d1a2f533d9cdf2b5bfc38c190b0d7466": {
           "added": 1780834745000,
           "file": {
